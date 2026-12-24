@@ -1,0 +1,6 @@
+{
+  "other_platforms": ["android", "google play", "play store"],
+  "blocked_terms": ["guaranteed"],
+  "blocked_keywords": ["some other app"],
+  "disabled_rules": []
+}

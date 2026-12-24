@@ -1,0 +1,12 @@
+{
+  "default": [
+    "application-identifier",
+    "com.apple.application-identifier",
+    "com.apple.developer.team-identifier",
+    "com.apple.security.app-sandbox"
+  ],
+  "must_be_false": ["get-task-allow", "com.apple.security.get-task-allow"],
+  "apps": {
+    "com.example.timer": ["com.apple.security.network.client"]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "en-US": {
+    "name": "Example Timer",
+    "subtitle": "Simple kitchen timers",
+    "description": "Run several timers at once and give each one a name.",
+    "keywords": "cooking,baking,countdown,kitchen",
+    "whatsNew": "Timers now keep their names after a restart.",
+    "supportUrl": "https://example.com/support"
+  }
+}
